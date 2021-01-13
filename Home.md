@@ -1,4 +1,4 @@
 # Docsy Project Information
 
-## Governance
+## [Project Governance](Project-Governance)
 
